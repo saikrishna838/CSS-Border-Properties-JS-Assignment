@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.button {
+  width: 200px;
+  margin: 10px;
+}
+
+.border-shorthand {
+    border: 5px solid #184b73;
+}
+
+.border-top-none {
+    border-top: none;
+    border-left: 5px solid #184b73;
+    border-right: 5px solid #184b73;
+    border-bottom: 5px solid #184b73;
+}
+
+.border-bottom-none {
+    border-bottom: none;
+    border-left: 5px solid #184b73;
+    border-right: 5px solid #184b73;
+    border-top: 5px solid #184b73;
+}
+
+.border-left-none {
+    border-left: none;
+    border-top: 5px solid #184b73;
+    border-right: 5px solid #184b73;
+    border-bottom: 5px solid #184b73;
+}
+
+.border-right-none {
+    border-right: none;
+    border-top: 5px solid #184b73;
+    border-left: 5px solid #184b73;
+    border-bottom: 5px solid #184b73;
+}
